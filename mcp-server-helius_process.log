@@ -1,0 +1,6 @@
+[2025-11-20 11:06] [开始] 获取项目信息: 开始处理项目 mcp-server-helius，仓库地址 https://github.com/dcSpark/mcp-server-helius
+[2025-11-20 11:06] [成功] Fork和克隆: 项目已成功Fork到iflow-mcp组织并克隆到本地
+[2025-11-20 11:06] [成功] 阅读代码: Node.js项目，提供Solana区块链数据访问的MCP服务器，包含40+个工具
+[2025-11-20 11:07] [成功] 修改配置: package.json name已修改为@iflow-mcp/mcp-server-helius
+[2025-11-20 11:08] [成功] 构建项目: npm install和npm run build成功完成，生成build/index.js
+[2025-11-20 11:08] [成功] 本地测试: 测试通过，成功识别38个工具，MCP服务器正常运行

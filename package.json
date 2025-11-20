@@ -1,5 +1,5 @@
 {
-  "name": "@mcp-dockmaster/mcp-server-helius",
+  "name": "@iflow-mcp/mcp-server-helius",
   "version": "0.1.6",
   "description": "A Model Context Protocol server example",
   "license": "MIT",
